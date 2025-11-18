@@ -1,0 +1,6 @@
+nombre,categoria,precio,stock,fecha,sku
+Laptop HP,Computadores,"1.800.000",15,2024/05/01,HP-001
+Mouse Gamer,Accesorios,85000,INVALID,2024-02-20,MS-998
+Teclado Pro,Accesorios,invalid,30,10-03-2024,TC-221
+Monitor Dell,Monitores,1200000,20,2024-10-10,DL-332
+Mouse Barato,Accesorios,20000,-3,2024/01/20,MS-001
